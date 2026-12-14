@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tic Tac Toe</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@700;800&display=swap" rel="stylseheet">
+    <link rel="stylesheet" href="tictactoe.css">
+</head>
+<body>
+
+        <!--
+    <h1>Tic Tac Toe</h1>
+    <hr>
+    <br>
+    -->
+
+    <img id="headline" src="./headline-white-cropped.png" alt="Tic Tac Toe">
+
+    <div id="game-modes">
+        <button id="mode-computer" class="mode-button active-mode">vs Computer</button>
+        <button id="mode-player" class="mode-button">2 Player</button> 
+    </div>
+
+    <div id="scoreboard">
+        <div class="score-box">
+            <img src="./X.png" alt="X">
+            <span id="score-x">0</span>
+        </div>
+        <div class="score-box draw-box">
+            <span id="score-label">Draws</span>
+            <span id="score-draw">0</span>
+        </div>
+        <div class="score-box">
+            <img src="./O.png" alt="O">
+            <span id="score-o">0</span>
+        </div>
+    </div>
+
+
+    <div id="game-board">
+        <div id="game-grid">
+            <div data-cell-index="0" class="game-cell"></div>
+            <div data-cell-index="1" class="game-cell"></div>
+            <div data-cell-index="2" class="game-cell"></div>
+            <div data-cell-index="3" class="game-cell"></div>
+            <div data-cell-index="4" class="game-cell"></div>
+            <div data-cell-index="5" class="game-cell"></div>
+            <div data-cell-index="6" class="game-cell"></div>
+            <div data-cell-index="7" class="game-cell"></div>
+            <div data-cell-index="8" class="game-cell"></div>
+        </div>
+        <img id="finish-line" src="./finished.png" alt="">
+    </div>
+
+    <p id="game-status"></p>
+    <button id="game-restart-button">New Round</button>
+    <script src="tictactoe.js"></script>
+</body>
+</html>
+
